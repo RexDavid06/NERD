@@ -1,0 +1,35 @@
+Document page: 25
+Source photo: IMG-20261021-WA0041.jpg
+
+Weight of the load
+
+= Yield point stress of shaft material
+
+= Factor of Safety
+
+35.3 Velocity of Chain Conveyor
+velocity of the chain conveyor is the speed at which the chain conveyor picks and delivers
+ty can be calculated by the expression in
+
+ting solid waste into the waste collector. This veloci
+
+(4.10)
+
+(4.1)
+
+S = Velocity of the Chain Conveyor [ms~*].
+
+D= Diameter of the sprocket=76.2[mm] = 0.0762m
+
+N= speed of the prime mover=150rpm [rpm].
+
+n= Number of teeth on the sprocket = 24.
+
+m= 3.142
+
+mDn_ %x0.0762x150 z
+= ee 2.99ms*
+
+12 12
+
+3.5.4 Load on the Chain

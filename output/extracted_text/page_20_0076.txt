@@ -1,0 +1,33 @@
+Document page: 20
+Source photo: IMG-20261021-WA0076.jpg
+
+ar panel consists of 5 Rye
+A solar pans of an assembly of solar cells, Ideally, a solar cell can be modeled by a
+
+saprent souree in pa i iode : ‘ i
+current source 111 Pp rallel with a diode. However, since no solar cell can be practically ideal, a
+
+chunt resistance Ry and @ series resistance R,components are added to the model, The resulting
+
+wivalent circuit of a solar cell is shown in Figure 3.1
+
+Diode
+
+Figure 3.1; Schematic diagram ofa solar cell (Adejuyigbe et al., 2013).
+
+he equation which describes the current- voltage characteristics of the cell is given as
+
+lv +IR.
+epee a
+
+q: charge on an electron
+
+n: diode quality factor
+
+T: working temperature of cell
+Vi: load voltage
+
+Jo; saturation current of diode
+I: current through Rs
+
+I, load current.

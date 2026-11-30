@@ -1,0 +1,13 @@
+Document page: 19
+Source photo: IMG-20261021-WA0072.jpg
+
+STATUS: UNREADABLE SOURCE — NO VERIFIED TEXT EXTRACTED.
+
+Full-resolution grayscale, illumination-flattened, denoised, CLAHE/unsharp,
+high-pass, Otsu/adaptive-threshold, rotated, perspective-corrected, notch-filtered
+and deblurred variants were OCR-tested with Tesseract 5.5.0 (PSM 3/4/6/7/11/12/13).
+No verifiable word, calculation, figure or page-number glyph was recovered.
+
+The DOCX contains only a clearly flagged editorial placeholder on printed page 19.
+No source words, calculations or figures were invented. Enhanced reference images
+are stored outside the DOCX in output/page19_reference/.

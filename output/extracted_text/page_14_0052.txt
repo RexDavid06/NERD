@@ -1,0 +1,60 @@
+Document page: 14
+Source photo: IMG-20261021-WA0052.jpg
+
+yor), Dae to ihe
+
+ORD Te ie Theat Caged fay de appari et soe i Che eee
+
+sel UTE CO i The jonttion, The donveyor wis designed ay a net shipe for euny
+
+aves, th
+
+at
+
+Vane oF ei DVO Te The whee oF Ue wind, Heil pet filtered ane the detirie in the sand belt
+
+4 to the trash bo fitted at the
+
+bowel ie eetiveyer The notion continues and the debrin joe
+
+box enn be
+
+yh ante ofthe machine When a certain aniouit at wantige was eater ted the trash
+
+an the
+
+show ut oF the Machine, disposed and Kept biel, Thin machine was able to addre
+
+grate HH Collection, Dut control of this fobot was hot witeless (his requintnye the operator 10
+
+yowwally punt the maehine to the diimp site when collection was completed
+
+wy eh a) (OTR) developed a water body cleaning abot, The project consisted of & motor
+
+sorated water wheel to run the project, Tt had four DC Motor of 12V, 7.6 Ampere, The device
+
+poh was running the project was ehain drive coupled, having collecting plate, The project
+
+sysnted of Avo main shatls balancing and hoisting the sprocket of the chain drive, The steel
+
+se with pressuriee air generated pressure head (o run the project on water surface. The
+
+bricated storage tank Was used to store the waste filfilling the purpose of the project.
+
+han et al (2019) worked on the design and fbrication of Smart Bin, This smart bin consisted
+
+» PICIOSO microcontroller, a gas sensor, a rain sensor, a De stepper motor, a ULN2003
+
++ motor driver, a [6x2 LCD screen, 4 Bluetooth module, and an ultrasonic sensor. Th this
+
+A the Ultasonie sensor was used in detecting the level of trash in the dust bin. Once the dust
+
+was Aled, automatically the door/lid was closed. The PIC Controller activated the motor
+
+wing the bin move to the destination for offloading. When at the destination the motor opens
+
+door, and the bin is offloaded. After offloading the motor get activated and goes to the
+
+place Rain sensors were used in detecting the rain and thus, close the bin. The gas
+
+was used to detect the smell from the bin, A Bluetooth device connected to the mobile

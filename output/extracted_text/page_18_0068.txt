@@ -1,0 +1,28 @@
+Document page: 18
+Source photo: IMG-20261021-WA0068.jpg
+
+7
+
+3.1; Material Properties of Mild Steel
+
+Value and Unit
+& Density 750fkeim?
+fb Strength 297[MPa}
+sate Tensile strength 345[MPa}
+210[GPa]
+0.30f-}
+80.7692[GPa]
+0,00000000012[1°C}
+fal Conductivity S6{W/m-K]
+
+Gific Heat 460[J/Kg-K]
+
+3.3.2 Stainless Steel
+Stainless steel is an alloy of tron that ts resistant to rusting and corrosion,
+3.3.3 Electric Motor
+
+Electric motors used in this work sre carefully selected so as to meet the torque, speed and
+
+requirements of the drainage cleaner. This motor must be able to deliver the required
+
+ve torque to move the chain conveyor.

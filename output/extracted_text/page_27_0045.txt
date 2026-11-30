@@ -1,0 +1,12 @@
+Document page: 27
+Source photo: IMG-20261021-WA0045.jpg
+
+T= torque
+
+m= combined mass of chain and load=1.45kg
+
+a= acceleration.
+
+r=radius for coupler = 0.09
+
+T = 1.45 x 0.003 x 0.09 = 3.9 x 10°°Nm

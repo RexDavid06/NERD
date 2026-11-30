@@ -1,0 +1,70 @@
+Document page: 13
+Source photo: IMG-20261021-WA0050.jpg
+
+ag leaning Purposes ind wins not
+v
+
+applicable for gathering or collection of din
+Hhanietal et al 4 O14
+
+‘ . ) deve a a
+
+tloped an autonomous cleaning robot for high way mamtance
+was achieved
+
+with a combination of
+
+4 Microcontroller-based System, a hardware cleaning
+ile and Wireless system
+
+This system consisted of an L298 H-bridge moor driver, two De
+
+rs. On RP reveivey ransrnitter
+
+and a Sim309 GSM/GPRS module. In its common mode of
+Hon, two De
+
+Mote “Te » ‘ s
+8 Were driven Simultaneously, both in forward and reverse direction
+
+I : .
+wtOr operations of the 'Wo motors was Controlled by input logic at pins 2 & 7 and 10 & 15
+logic 00 or J] Slopped the corresponding motor. Logic 01 and 10 was used to rotate it in
+
+ise and anticlockwise directions, respectively, Enable pins | and 9 (corresponding to the
+OlOrs) Were
+
+high for the motors {o start operating. When an enable input was high, the
+
+ted driver got enabled. As a result, the Outputs became active and worked in phase with
+
+puts. Similarly,
+
+when the enable input was low, that driver was disabled, and their outputs
+
+ff and in the
+
+high-impedance state. This system was designed primarily for street/road
+
+p/sweeping and failed to address the challenge of collection of waste from the road sides.
+
+tal (2018), developed
+
+a garbage collector on the beach using solar power. The System
+
+structed on a metal frame, It consisted of a conveyor, a 24 DC battery, spur gears, solar
+
+© trash box, and two DC motors, When the machine was switched on, the power from
+
+ty reaches the motor, There were two motors kept on this machine. One motor w
+
+as used
+
+ng the wheels while the other motor was used for the rotation of conveyor. When the
+
+eceived power, the motor assigned to the wheels starts its work by moving the wheels
+
+AL the same time, the motor assigned for conveyor does its work by rotating the
+(0 the direction opposite to wheels, By this motion, the sand in the ground starts to get
+
+whine by the slope present in the front of the machine. Sand from the slope goes to the

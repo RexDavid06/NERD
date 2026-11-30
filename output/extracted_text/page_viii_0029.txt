@@ -1,0 +1,49 @@
+Document page: viii
+Source photo: IMG-20261021-WA0029.jpg
+
+Stainless Steel
+
+423. Blectric Motor
+20
+
+334 Solar Panel and Solar Charge Controller
+
+4
+
+33.5 Waste Collector Trash Can
+
+33.6 Power Supply and Battery
+
+3.4 Fabrication Procedure
+
+3.5 Design Calculation 2
+a
+
+3.5.1 Battery Size, Capacity, Charge and Discharge Time
+
+352 Design of Shaft
+
+3.53 Velocity of Chain Conveyor 25
+3.5.4 Load on the Chain 26
+26
+
+3.55 Effective Tension
+
+3.5.6 Design of Electric Motor 27
+3.6 Fabrication stages 28
+3)
+
+3.7 Conceptual design
+
+R: RESULTS AND DISCUSSION
+
+CHAPTER FOU
+
+4.1 Performance Evaluation and Discussion 32
+
+4.2 Bill of Materials 3
+MM
+
+4.3 Maintenance of the Machine
+
+CHAPTER FIVE: CONCLUSION AND RECOMMENDATION

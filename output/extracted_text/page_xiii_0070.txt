@@ -1,0 +1,17 @@
+Document page: xiii
+Source photo: IMG-20261021-WA0070.jpg
+
+Velocity of the Chain Conveyor [ms]
+Twisting moment (torque) on the shafts
+Maximum velocity chain conveyor
+
+Weight of the load
+
+Weight of the conveyor
+
+Yield point stress of shaft material
+Maximum allowable bending stress
+
+Maximum allowable shear stress
+
+Xill

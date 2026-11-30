@@ -1,0 +1,37 @@
+Document page: 24
+Source photo: IMG-20261021-WA0039.jpg
+
+Design of Shaft
+
+‘Cmax
+
+= [/(M? + T?))
+
+aces:
+= twisting moment (torque) on the shafts
+
+pe COP Ere 001200 519
+"Qin 2xi400 —
+* — maximum bending moment in the shafts
+245N x 0.3048
+M= — = 37.34Nm
+= = = maximum allowable bending stress
+297
+Gmax — a = 148.5MPa
+= oe = maximum allowable shear stress
+148.5
+= = 74.25MPa
+
+Tmax ~ 2x2
+
+ower transmitted in the shaft
+
+peed or revolution per minute (rpm)
+
+24
+
+(4.7)
+
+(4.8)
+
+(4.9)

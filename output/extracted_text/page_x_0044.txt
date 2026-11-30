@@ -1,0 +1,15 @@
+Document page: x
+Source photo: IMG-20261021-WA0044.jpg
+
+LIST OF FIGURES
+
+Figure 3.1: Schematic Diagram of a Solar Cell
+
+Figure 3,2: Power Supply Circuit
+
+Figure 3.3: Metal Framework done with Various Machine Processes
+
+Figure 3.3: Fabrication of the Chain conveyor mechanism and other parts
+
+Figure 3.3: Model Fabrication Completed
+Figure 3.4: 3D Modelling done in Solidworks software

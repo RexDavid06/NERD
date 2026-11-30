@@ -1,0 +1,42 @@
+Document page: 12
+Source photo: IMG-20261021-WA0046.jpg
+
+puening ME
+
+sume ib may
+
+iv. Ash waste can potentially harm people
+
+piven though the ash that remains from the proce
+
+contains 4 number of poisons and heavy met
+
+correctly, it can cause serious harm to the pub
+
+2,7 Review of Similar Works
+
+{n the work of Ajith et al. (2016) 2 fioor cleaner robot ¥
+
+This cleaner robot was an indoor appliance, which wors
+
+modes, It was both a vacuum cleaner as well as floor cl
+sweeping and mopping operations. Detachable mop was &
+
+| versatile. In the automatic mode, the robot performs all operations by
+
+had peculiarity of displaying the elapsed time and the proport
+
+commercial purposes also.
+
+Ly
+
+Kunj et al.. (2016), designed and fabricated an automatic house cleaning robot (HER). This ree
+
+could remove debris from floor and clean floor by scrubbers. The robot also ab
+dirty water and leave floor dry. Vacuum cleaning method was used to suck particles of various
+sizes. The HCR developed consisted of the suction port, scrubber cleaner, transmitter AT
+89C2051-24PI and receiver. The two wheels were driven by a 200 rpm motors. Blower fan were
+
+used to create suction & for power supply battery was used. This system was only suitable for
+
+12

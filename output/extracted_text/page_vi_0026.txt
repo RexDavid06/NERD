@@ -1,0 +1,18 @@
+Document page: vi
+Source photo: IMG-20261021-WA0026.jpg
+
+ABSTRACT
+
+The designed work is drainage cleaner for collection of solid wastes such as plastic bottles,
+polyethylene bags, paper, etc on drainage channels such as gutters was designed and fabricated.
+This machine was built using locally sourced materials such as mild steel pipes and stainless
+steel shaft. The machine consists of two belts which are driven by two sprockets attached to the
+top shaft which was coupled to a 12V DC geared electric motor with a torque of 40Nm. The
+machine was designed to be powered by a 12V 7.5Ah battery which was charged by a 20W solar
+PV panel. The chains were linked to form a conveyor with four collectors for evacuation of
+floating solid wastes from drainages. The machine dimensions were designed to be 584.2 x 508 x
+1016mm. The machine was found to be effective in evacuation of floating solid waste materials
+from drainage channels. The machine when tested was found to have an overall efficiency of
+82% and was also found to be cost effective and affordable to fabricate as the overall cost of
+materials used for the fabrication was calculated to be NGN80700. This project reduces the
+human effort in cleaning the drainage system.
