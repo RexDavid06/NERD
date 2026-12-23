@@ -1,0 +1,855 @@
+DESIGN AND CONSTRUCTION OF AN AUTOMATIC SOLAR POWERED DRAINAGE CLEANER
+PRESENTED BY
+ BUCHI REX-DAVID 
+MECH/17/250
+SUBMITTED TO
+THE DEPARTMENT OF MECHANICAL ENGINEERING
+FACULTY OF ENGINEERING AND TECHNOLOGY,
+MADONNA UNIVERSITY, AKPUGO CAMPUS, ENUGU
+IN PARTIAL FULFILLMENT OF THE REQUIREMENT FOR THE AWARD OF BACHELOR OF ENGINEERING (B.ENG) DEGREE IN MECHANICAL ENGINEERING.
+SEPTEMBER, 2022.
+
+
+DESIGN AND CONSTRUCTION OF AN AUTOMATIC SOLAR POWERED DRAINAGE CLEANER
+PRESENTED BY
+ BUCHI REX-DAVID 
+MECH/17/250
+SUBMITTED TO
+THE DEPARTMENT OF MECHANICAL ENGINEERING
+FACULTY OF ENGINEERING AND TECHNOLOGY,
+MADONNA UNIVERSITY, AKPUGO CAMPUS, ENUGU
+IN PARTIAL FULFILLMENT OF THE REQUIREMENT FOR THE AWARD OF BACHELOR OF ENGINEERING (B.ENG) DEGREE IN MECHANICAL ENGINEERING.
+SEPTEMBER, 2022.
+
+CERTIFICATION PAGE
+This is to certify that I are responsible for the work titled: Design and Construction of an Automatic Solar Powered Drainage Cleaner, submitted in this thesis, that the original work is mine, except as the specified in acknowledgement and references, and that neither the thesis nor the original work contained therein has been submitted to this university or any institution for award of a degree.
+______________________10/9/22
+Buchi Rex-DavidDate:
+(Student)
+
+APPROVAL PAGE
+This project report was read and approved as satisfying the requirement for the award of Bachelor of Engineering (B.ENG) degree in Mechanical Engineering, Faculty of Engineering, Madonna University, Akpugo Campus.
+......................................25/07/2023
+Engr. Paul OkpalaDate:
+(Supervisor)
+............................................................................
+Engr. Ani SundayDate:
+(Head of Department)
+............................................................................
+Prof. C.H AchebeDate:
+(External Supervisor)
+
+
+DEDICATION
+This project work is dedicated to God Almighty for his profound love in my life and protection throughout my years of studies in institution Madonna University.
+
+ACKNOWLEDGEMENT
+I give profound gratitude to God Almighty for life, protection, and strength to carry out this work. I also wish to express my sincere appreciation to my wonderful supervisor, Engr. Paul Okpala, the Head of Department (H.O.D) of Mechanical Engineering Department Engr. Ani Sunday .N, and other esteemed lecturers such as Engr. Ogunleye J.O, Engr. Obialor L.U, Engr. Prof. Okorie B.A, Engr. Okoji Kenneth, Engr. Dr. Mbah C.N for their impact at different time and in different ways. My gratitude and appreciation goes in very special way to my wonderful parents for their unconditional love coupled with their immeasurable financial and moral support. Finally, I can’t possibly help but acknowledge the interesting contribution by my wonderful siblings and all my friends. God bless you all.
+
+ABSTRACT
+The designed work is drainage cleaner for collection of solid wastes such as plastic bottles, polyethylene bags, paper; etc on drainage channels such as gutters was designed and fabricated. This machine was built using locally sourced materials such as mild steel pipes and stainless steel shaft. The machine consists of two belts which are driven by two sprockets attached to the top shaft which was coupled to a 12V DC geared electric motor with a torque of 40Nm. The machine was designed to be powered by a 12V 7.5Ah battery which was charged by a 20W solar PV panel. The chains were linked to form a conveyor with four collectors for evacuation of floating solid wastes from drainages. The machine dimensions were designed to be 584.2 x 508 x 1016mm. The machine was found to be effective in evacuation of floating solid waste materials from drainage channels. The machine when tested was found to have an overall efficiency of 82% and was also found to be cost effective and affordable to fabricate as the overall cost of materials used for the fabrication was calculated to be NGN80700. This project reduces the human effort in cleaning the drainage system.
+
+TABLE OF CONTENTS
+TitleI
+CertificationII
+Approval PageIII
+DedicationIV
+AcknowledgementV
+AbstractVI
+Table of ContentVII
+List of FiguresX
+List of TablesXI
+List of SymbolsXII
+CHAPTER ONE: INTRODUCTION
+1.1 Background to the Study1
+1.2 Statement of the Study2
+1.3 Aim and Objectives of the Study3
+1.4 Significance of the Study3
+1.5 Scope of the Study4
+CHAPTER TWO: LITERATURE REVIEW
+2.1 Historical Background of Waste Management5
+2.2 Early Waste Disposal7
+2.3 Developments in Waste Management8
+2.4 Incinerator9
+2.5 Advantages of incineration10
+2.6 Disadvantage of incineration11
+2.7 Review of Similar Works12
+2.8 Summary of Literature15
+CHAPTER THREE: MATERIALS AND METHOD
+3.1 System Description16
+3.2 Design Considerations16
+3.3 Material Selection16
+3.3.1 Mild Steel17
+3.3.2 Stainless Steel18
+3.3.3 Electric Motor18
+3.3.4 Solar Panel and Solar Charge Controller20
+3.3.5 Waste Collector/Trash Can21
+3.3.6 Power Supply and Battery21
+3.4 Fabrication Procedure21
+3.5 Design Calculation23
+3.5.1 Battery Size, Capacity, Charge and Discharge Time23
+
+3.5.2 Design of Shaft24
+3.5.3 Velocity of Chain Conveyor25
+3.5.4 Load on the Chain26
+3.5.5 Effective Tension26
+3.5.6 Design of Electric Motor27
+3.6 Fabrication stages28
+3.7 Conceptual design31
+CHAPTER FOUR: RESULTS AND DISCUSSION
+4.1 Performance Evaluation and Discussion32
+4.2 Bill of Materials33
+4.3 Maintenance of the Machine34
+CHAPTER FIVE: CONCLUSION AND RECOMMENDATION
+5.1 Conclusion35
+5.2 Recommendation35
+5.3 Contribution to Knowledge37
+REFERENCES37
+APPRENTICE40
+
+
+LIST OF FIGURES
+
+Figure 3.1: Schematic Diagram of a Solar Cell
+Figure 3,2: Power Supply Circuit
+Figure 3.3: Metal Framework done with Various Machine Processes
+Figure 3.3: Fabrication of the Chain conveyor mechanism and other parts
+Figure 3.3: Model Fabrication Completed Figure 3.4: 3D Modelling done in Solidworks software
+Figure 3.4 3D Modelling done in solid works software
+List OF TABLES
+Table 3.1 Materials Properties of Mild Steel
+Table 3.2 Electric Motor Specifications
+Table 4.1 Experimental Evaluation of Machine
+
+
+LIST OF SY MBOLS
+Acceleration.
+Centre Distance {m]
+Diameter of the shaft
+Diameter of the sprocket
+Force generated by Electric Motor {N}
+Factor of Safety
+Load per square meter
+Current supplied by Solar Charge Controller [A]
+Total Current required by all components {A}
+Maximum Load on the Chain [N]
+Combined mass of chain and load
+Maximum bending moment in the shafts
+Speed or revolution per minute (rpm)
+Number of teeth on the sprocket
+Peukert exponent. For lead acid battery
+Power Consumed by the motor
+Total Electrical Power {Watts]
+Power transmitted in the shaft
+Radius for coupler
+
+Velocity of the Chain Conveyor [ms] 
+Twisting moment (torque) on the shafts 
+Maximum velocity chain conveyor
+Weight of the load
+Weight of the conveyor
+Yield point stress of shaft material Maximum allowable bending stress
+Maximum allowable shear stress
+
+CHAPTER |
+INTRODUCTION
+11 Background to the Study
+Waste is a global issue. If not properly dealt with, waste poses threats to both public health and
+the environment, It in a growing issue linked directly to the way society produces and consumes
+god it concerns everyone (United Nations Environment Programme (UNEP), 2015). Waste is an
+important by-produet of human netivities that are mostly thrown away, because they are
+considered useless, All humans produce wastes of various types; for example, urine and faeces,
+wastes from washing and cooking, and solid wastes produced at home, workplaces, schools,
+fiospitals and other public places (Tehobanoglous & Kreith, 2002).
+Domestic solid waste can be defined as any unavoidable material resulting from domestic
+activity, for which there is no economic demand and which must be disposed of (Sridhar, 1996).
+It can also be referred to as garbage and rubbish created from the day-to-day activities of living
+in residential unit and does not include furniture, large rugs and household hazardous waste
+(Conant & Fadem, 2008), Domestic solid wastes can be grouped into two major components; decomposable refuse and non-decomposable refuse (Ikhuoria, 2002), which can further be jassified into food waste, paper, glass and other household wastes (World Health Organization,
+1984)
+Fvery year, roughly eight million tons of plastic garbage are deposited on land which eventually
+find their way to drainages this clogging them which has been found to be a major source of
+Nooding(Arun, et al, 2018), This work thus seeks to design and fabricate a machine capable of
+
+sther floating solid wastes from drainages The proposed
+>» wastes such as plastics and ¢
+-d to be self-sustaining thus, solar power 1s proposed as its source of power
+machine ts desires ¢
+1.2 Statement of the Problem
+Deposition of waste is a major problem in the world due te the increase in population, Especially
+naterials like plastics deposition are a big threat to the environment since they take more time to
+Edecay comparing with other degradable materials. Comparing to the urban places. plastics that bare being thrown on the coasts of beaches increases the plastic garbage level. This causes land pollution and also harmful to the environment and us. Due to this. soil fertility is reduced. water
+Sways and drainages blocked resulting in sever environmental challenges. (Arun, et al., 2018)
+There is a growing understanding among nations of the negative impacts that solid wastes can have on the local environment (air, water, soil, human health) and also on climate change ( United Nations Environment Programme (UNEP), 2017). Solid waste management problem Is ritically serious in developing nations and the streets being continually littered with the
+sresence of solid waste from residential and commercial activities as valuable habitats and
+biodiversity are being threatened by improper management of solid waste (Alam & Ahmade, 2013; Ayhan, 2011). Out of the different categories of wastes generation. solid wastes have
+nosed a huge problem in Nigeria (Geoffrey, 2005). The quantity and generation rate of solid
+yastes in Nigeria have increased tremendously over the past few years, with lack of efficient and
+oder technologies for management of the wastes (Babayemi & Dauda, 2009). Cities in
+Nigeria, being among the fastest growing cities in the world according to Ozoemene, et al.
+2014), are faced with the problem of solid waste management. The implication is alarming
+hen a country is growing rapidly and the wastes generated by its citizens are not being
+fficiently managed. These waste eventually find their way to drainage channels thereby
+2
+
+obstructing the flow of water, The main drivers of solid waste problems i Nigeria have been associated with pov erty, high population and urbanization growth rates, compounded by a weak and underfunded infrastructure (such as inability to segregate wastes at source) (Walling ¢ al... 2004), Thus, it has become imperative that @ solution to address the wastes deposited in drainage
+channels be developed.
+7 143 © Aimand Objectives of the Study This project is aimed at the design and construction of an automatic solar powered drainage cleaner. The specific objectives of this study are:
+i. To design a chain conveyor mechanism er) in waste management.
+To implement renewable energy (solar pow’
+1.4 Significance of the Study
+Waste collection and rubbish disposal play an extremely important role in the global cleanliness and sustainability drive, with people's health and the conservation of resources being the responsibility of every government. Waste management and recycling collection can help ‘conserve our planet's natural beauty which can be flawed by thoughtless disposal of waste, fly-
+tipping and senseless littering and also mitigate against flooding. Thus, the design, fabrication
+and implementation of the drainage cleaner will aid in addressing waste management and its ssociated effec i 5 shi i i i associated effect of flooding as the machine can easily be deployed in open drainages to evacuate
+floating solid wastes. Also, due to the proposed choice of solar energy, waste evacuation from
+open drainages can be effectively carried out without the need for man power or any other source
+of mechanical power.
+Proper implementation of this system in drainages and water ways will assist in the reduction of
+the amount of plastics and other types of non-biodegradable wastes that find their way into the
+
+vo wastes fom around water we snd deatngee @iTl Teel ty adele Wr
+beige clomwed by thin type of salid wate i r !
+4 Svope/Eteitation of the Stily
+designing and fabricating @
+it mdly ooo, on addressing Improper wane Nvariigente ni by
+poly ihylene, paper, ets
+wachine capable of evacuating Moating solid wanton plietie battle
+fos yarnaye channels The propoxed machine focuses On the use of solar panel ite source at
+The naehine fe to be desipned to work indoor drainages
+
+CHAPTER 2 | LITERATURE REVIEW
+2.1 Historical Background of Waste Management
+Waste management (or waste disposal) are the activities and actions required 10
+Manage waste from its inception to its final disposal (United Nations Statistics Division ~ Bpvironment Statistics, 2017). This includes the collection, transport, treatment and disposal of
+Waste, together with monitoring and regulation of the waste management process: Waste can be
+Solid, liquid, or gas and each type has different methods of disposal and management.
+Waste management deals with all types of waste, including industrial, biological and household.
+in some cases, waste can pose a threat to human health (wikipedia.com, 2014). Waste is
+produced by human activity, for example, the extraction and processing of raw materials. Waste
+fanagement is intended to reduce adverse effects of waste on human health,
+he environment or aesthetics. Waste management practices are not uniform among countries
+developed and developingnations);regions(urban and ruralareas),and residential and industrial s
+tors can all take different approaches (Davidson, 201 1). A large portion of waste management
+factices deal with municipal solid waste (MSW) which is the bulk of the waste that is created
+§ household, industrial, and commercial activity (Glossary of environmental and waste
+fanagement terms , 2003).
+he sources of solid waste include residential, commercial, institutional, and industrial activities.
+rtain types of wastes that cause immediate danger to exposed individuals or environments are
+assified as hazardous. All nonhazardous solid waste from a community that requires collection
+d transport to 4 processing or disposal site is called refuse or municipal solid waste
+
+YMSW). Refuse includes garbage and rubbish. Garbage is mostly decomposable food waste;
+Aibbish is mostly dry material such as glass, paper, cloth, or wood. Garbage is highly putrescible
+by decomposable, whereas rubbish is not. Trash is rubbish that includes bulky items such as old
+welrigerators, couches, or large tree stumps. Trash requires special collection and handling
+(Nathanson, 2020),
+Construction and demolition (C&D) waste (or debris) is a significant component of total solid
+Waste quantities (about 20 percent in the United States), although it is not considered to be part
+Sf the MSW stream. However, because C &D waste is inert and nonhazardous, it is usually disposed of in municipal sanitary landfills. Another type of solid waste, perhaps the fastest- srowing component in many developed countries, is electronic waste, or e-waste, which includes
+discarded computer equipment, televisions, telephones, and a variety of other electronic devices.
+(Concem over this type of waste is escalating. Lead, mercury, and cadmium are among the
+materials of concern in electronic devices, and governmental policies may be required to regulate
+heir recycling and disposal (Jeevan et al.., 2003).
+Solid-waste characteristics vary considerably among communities and nations. American refuse
+§ usually lighter, for example, than European or Japanese refuse. In the United States paper and aperboard products make up close to 40 percent of the total weight of MSW; food waste counts for less than 10 percent. The rest is a mixture of yard trimmings, wood, glass, metal, lastic, leather, cloth, and other miscellaneous materials. In a loose or uncompacted state, MSW f this type weighs approximately 120 kg per cubic metre (200 pounds per cubic yard), These igures vary with geographic location, economic conditions, season of the year, and many other
+actors. Waste characteristics from each community must be studied carefully before any
+eatment or disposal facility is designed and built (Jonas & Jeroen, 2011).
+
+oper solid-waste collection is important for the protection of public health, safety, and
+jronmental quality, It is a labour intensive activity, accounting for approximately three- iurters of the total cost of solid-waste management. Public employees are often assigned to the
+Sk, but sometimes it is more economical for private companies to do the work under contract to
+he municipality or for private collectors to be paid by individual home owners. A driver and one
+# two loaders serve each collection vehicle. These are typically trucks of the enclosed,
+ompacting type, with capacities up to 30 cubic metres (40 cubic yards). Loading can be done
+om the front, rear, or side. Compaction reduces the volume of refuse in the truck to less than
+Alf of its loose volume (Albert, 2011),
+fhe task of selecting an optimal collection route is a complex problem, especially for large and
+lenscly populated cities. An optimal route is one that results in the most efficient use of labour
+ind equipment, and selecting such a route requires the application of computer analyses that
+scount for all the many design variables in a large and complex network. Variables include
+equency of collection, haulage distance, type of service, and climate. Collection of refuse in
+ral areas can present a special problem, since the population densities are low, leading to high
+hit costs (Nanda et al.., 2003).
+2.2 Early Waste Disposal
+ancient cities, wastes were thrown onto unpaved streets and roadways, where they were left to
+cumulate. It was not until 320 BCE in Athens that the first known law forbidding this practice
+as established. At that time a system for waste removal began to evolve in Greece and in the
+ck-dominated cities of the eastern Mediterranean, In ancient Rome, property owners were
+sponsible for cleaning the streets fronting their property. But organized waste collection was
+
+coomay. Waser’ setese Cas were = Gees & Se Uae Ses eS
+des were used to collect and Hasspor: WSS A Semicam develors
+can cities were incmeratine solid waste. Even ea. bowever, most of the larsest cies
+still using primitive disposal methods sach as open Gampmg om land or m water \Abarca ct
+advances continued dunmg the first half of the 2th century, meladme the
+of garbage grinders, compaction trucks, and pneumani collechon systems By mad-
+. however, it had become evident that open demping and improper incmeranen of solid
+
+Zs F Te ‘= ee
+—
+kJ be}
+— «=
+vere causing problems of pollution and jeopardizing public health. As a re
+to reduce the reliance on
+Bandfills were developed to replace the practice of open dumping and entes . azardous and Baste incineration. In many countries waste was divided into two categories, hazard
+. = . ills were onhazardous, and separate regulations were developed for their disposal Landf
+Nya Py. t Re nent Wesigned and operated in a manner that minimized risks to public health and the environme
+Jew refuse incinerators were designed to recover heat energy from the waste and were provided
+ith extensive air pollution control devices to satisfy stringent standards of air quality Modern
+jid-waste management plants in most developed countries now emphasize the practice
+sfrecycling and waste reduction at the source rather than incineration and land disposal.
+2.4 Incinerator
+f cineration may be defined as the thermal destruction of the waste at elevated temperature say 1200 o€ to 16000C under controlled operational condition. The products of combustion are jarbon-dioxide, water, and ash as a residue. The unit in which the process takes place is termed
+& Incinerator. Properly controlled incineration is an effective means of reducing waste volume. ensures cleaner and more complete combustion of waste and lends itself well to waste disposal areas where population density is relatively high and availability of sites for landfill is low. tential pollutants can be contained within the resulting residue which, if disposed of carefully, duces the risk of contamination of local groundwater. Landfill will always be required for the sidue, which typically amounts to about one-third of the initial mass of waste. There are pwever, a number of technical, social and environmental problems associated with incineration.
+ese arise from the potential pollutants contained in the emissions and residual solids remaining
+fier from the combustion process.
+
+25 Advantages of incineration
+Decreases quantity of waste
+F “duce - solid quantity of Incinerators are able to decrease the quantity of waste by 95% and reduce the solid q ; ? cre vaste, Hence, the original waste by 80-85% depending on the components that were in solid was!
+; ' : ~y definitely decrease -ven though incinerators do not completely get rid of dumping ground, they definitely ‘i
+he quantity of land needed, For nations that are small in size and with a shortage of la
+japan, this is noteworthy since landfills take up big amounts of land required for other productive
+SCS.
+ji, Production of heat and power
+uring the 1950s, energy costs increased considerably. So a lot of countries incorporated the
+eat and energy produced from waste incinerators for the generation of power by using steam
+rbines. Moreover, Europe and Japan have now integrated incinerators into modern heating
+stems. For example, Sweden generates 8% of its heating needs from waste incinerators. Pp g g
+rthermore, other countries that have cold weather utilize the heat from the incinerators for
+arming their homes and places of work in areas near the plant.
+i. Reduction of Pollution
+search has shown that solid waste incinerators are less likely to pollute the environment than dfills do, One particular study done during a 1994 lawsuit in the US showed that a waste inerator location was more environment-friendly compared to a landfill. The research ‘overed that the landfill was releasing higher quantities of greenhouse gases, nitrogen oxides, xin, hydrocarbons, and non-methane organic compounds. Landfills also leach poisonous
+icals into the water below thus contaminating underground water systems.
+10
+
+iv. Incinerators have filters for trapping pollutants The main problem conceming the incineration of solid waste Was the release of hazardous particularly dioxin. Nonetheless, up [0 date incinerator plants use filters to trap plants operate within the
+4 i compounds. , The current incineration
+pazardous gases and particulate dioxin, required pollution limits recommended by the Environmental Protection Agency and I jmrernational protocols, .a 2,6 Disadvantage of incineration 4 i. It is expensive s of
+The installation of an incineration plant is an expensive Process: Particularly, the cost constructing the infrastructure to the costs of operating the incineration plants are very high. “Besides, an incineration plant requires trained personnel and devoted staff to man its operation. which adds to the already high costs of
+cinerator plants also need regular maintenance,
+operating It.
+ii. Pollutes the environment cinerators produce smoke during the burning process. The smoke produced includes acid pases, carcinogen dioxin, particulates, heavy metals, and nitrogen oxide. These gases are
+that dioxin produced in the plant is a cancer
+poisonous to the environment. Research has shown
+orming chemical.
+ii, The possibility of long-term problems
+11
+
+puening ME
+sume ib may
+iv. Ash waste can potentially harm people
+piven though the ash that remains from the proce
+contains 4 number of poisons and heavy met
+correctly, it can cause serious harm to the pub
+2,7 Review of Similar Works
+{n the work of Ajith et al. (2016) 2 fioor cleaner robot ¥
+This cleaner robot was an indoor appliance, which wors
+modes, It was both a vacuum cleaner as well as floor cl sweeping and mopping operations. Detachable mop was &
+| versatile. In the automatic mode, the robot performs all operations by
+had peculiarity of displaying the elapsed time and the proport
+commercial purposes also.
+Ly
+Kunj et al.. (2016), designed and fabricated an automatic house cleaning robot (HER). This ree
+could remove debris from floor and clean floor by scrubbers. The robot also ab dirty water and leave floor dry. Vacuum cleaning method was used to suck particles of various sizes. The HCR developed consisted of the suction port, scrubber cleaner, transmitter AT 89C2051-24PI and receiver. The two wheels were driven by a 200 rpm motors. Blower fan were
+used to create suction & for power supply battery was used. This system was only suitable for
+12
+
+ag leaning Purposes ind wins not v
+applicable for gathering or collection of din Hhanietal et al 4 O14
+‘ . ) deve a a
+tloped an autonomous cleaning robot for high way mamtance was achieved
+with a combination of
+4 Microcontroller-based System, a hardware cleaning ile and Wireless system
+This system consisted of an L298 H-bridge moor driver, two De
+rs. On RP reveivey ransrnitter
+and a Sim309 GSM/GPRS module. In its common mode of Hon, two De
+Mote “Te » ‘ s 8 Were driven Simultaneously, both in forward and reverse direction
+I : . wtOr operations of the 'Wo motors was Controlled by input logic at pins 2 & 7 and 10 & 15 logic 00 or J] Slopped the corresponding motor. Logic 01 and 10 was used to rotate it in
+ise and anticlockwise directions, respectively, Enable pins | and 9 (corresponding to the OlOrs) Were
+high for the motors {o start operating. When an enable input was high, the
+ted driver got enabled. As a result, the Outputs became active and worked in phase with
+puts. Similarly,
+when the enable input was low, that driver was disabled, and their outputs
+ff and in the
+high-impedance state. This system was designed primarily for street/road
+p/sweeping and failed to address the challenge of collection of waste from the road sides.
+tal (2018), developed
+a garbage collector on the beach using solar power. The System
+structed on a metal frame, It consisted of a conveyor, a 24 DC battery, spur gears, solar
+© trash box, and two DC motors, When the machine was switched on, the power from
+ty reaches the motor, There were two motors kept on this machine. One motor w
+as used
+ng the wheels while the other motor was used for the rotation of conveyor. When the
+eceived power, the motor assigned to the wheels starts its work by moving the wheels
+AL the same time, the motor assigned for conveyor does its work by rotating the (0 the direction opposite to wheels, By this motion, the sand in the ground starts to get
+whine by the slope present in the front of the machine. Sand from the slope goes to the
+
+yor), Dae to ihe
+ORD Te ie Theat Caged fay de appari et soe i Che eee
+sel UTE CO i The jonttion, The donveyor wis designed ay a net shipe for euny
+aves, th
+at
+Vane oF ei DVO Te The whee oF Ue wind, Heil pet filtered ane the detirie in the sand belt
+4 to the trash bo fitted at the
+bowel ie eetiveyer The notion continues and the debrin joe
+box enn be
+yh ante ofthe machine When a certain aniouit at wantige was eater ted the trash
+an the
+show ut oF the Machine, disposed and Kept biel, Thin machine was able to addre
+grate HH Collection, Dut control of this fobot was hot witeless (his requintnye the operator 10
+yowwally punt the maehine to the diimp site when collection was completed
+wy eh a) (OTR) developed a water body cleaning abot, The project consisted of & motor
+sorated water wheel to run the project, Tt had four DC Motor of 12V, 7.6 Ampere, The device
+poh was running the project was ehain drive coupled, having collecting plate, The project
+sysnted of Avo main shatls balancing and hoisting the sprocket of the chain drive, The steel
+se with pressuriee air generated pressure head (o run the project on water surface. The
+bricated storage tank Was used to store the waste filfilling the purpose of the project.
+han et al (2019) worked on the design and fbrication of Smart Bin, This smart bin consisted
+» PICIOSO microcontroller, a gas sensor, a rain sensor, a De stepper motor, a ULN2003
++ motor driver, a [6x2 LCD screen, 4 Bluetooth module, and an ultrasonic sensor. Th this
+A the Ultasonie sensor was used in detecting the level of trash in the dust bin. Once the dust
+was Aled, automatically the door/lid was closed. The PIC Controller activated the motor
+wing the bin move to the destination for offloading. When at the destination the motor opens
+door, and the bin is offloaded. After offloading the motor get activated and goes to the
+place Rain sensors were used in detecting the rain and thus, close the bin. The gas
+was used to detect the smell from the bin, A Bluetooth device connected to the mobile
+
+sted with Taam rods. iSt
+of 2 1ZV DC motor, 2 1ZV bestery, 2
+«so be developed on a matal chassis, A 2Owatt sola pane i 1 be nsed in charesne Of
+
+cHarrens
+MATERIALS AND MET HODS
+Syataity Doxet iption ess the challenges
+il jyich seeks to addr
+rer progvaned 1 UMS project work is one w ides and peaches.
+he CratVARe tear Pavone raniagernent expecially the menace of wastes littered on street, road § porno of (his SYSCOI US based on the use ofa ehain conveyor mechonistt. Ne proposed avaste collector 18:0 be fabricated on 0 metal frame: A chain conveyor with metal puch nents anached to the chains, A 12V DE motor is used in driving the chain conveyor:
+a2 Design Considerations the design and fabrication of the drainage cleaner, the following factors were put into sideration during the selection of materials and choice of fabrication method: safety, strength, ar and tear, reliability. rigidity, stability, size and shape, power consumption, cost, intenance, Source material, market availability and chassis maneuverability.
++ Material Selection selecting materials to be used in fabricating 4 particular machine, we must take a critical look the conditions 1 which the machine will operate and consider the nature of the job to be done the machine. From these, It is expected that a good compilation of suitable materials for the
+s components will also be made.
+f the simple lift, the following general criteria
+the selection of materials for the fabrication 0
+considered: Resistant to Corrosion
+16
+
+Good wield-ability
+all of the above properties:
+ractical, it is almost impossible to obtain a single material with
+ble to select
+een the various factors to be a
+is therefore forced to come to a compromise betw
+erials.
+ever, in the fabrication of the drainage cleaner, mild-steel is used.
+3.3.1 Mild Steel
+ich hardens when
+carbon and seyeral other elements, Wh!
+js a crystalline alloy of iron, y be cast, rolled or forged.
+red above its critical temperature. Tt contains no slag and ma ntains. Carbon is the most important
+js classified according to the alloy elements it co
+rbon steel
+d according to carbon content. Plain ca’
+nt and for this reason all Steel are classifie
+only divided into three groups;
+Low Carbon (up to 0.30% carbon content).
+(0.31 to 0.55% carbon content).
+Medium carbon
+High carbon -0.36-1%
+ce material for the fabrication parts of the solar tracker. Parts
+] is selected as the choi
+and servo motor mount are fabricated from mild steel.
+the base stand, solar panel brace,
+pabilities like yield and ultimate stress, density, and
+e to its availability, known ca
+on of the machine frame due to it being less
+Mild steel in also selected for the fabricati
+inless steel, tin and aluminum. The material specifications of the
+as compared to sta
+| used are shown in Table3.1.
+
+7
+3.1; Material Properties of Mild Steel
+Material property
+Value and Unit
+Density
+7850 kg/m³
+Yield Strength
+297 MPa
+Tensile strength
+345 MPa
+Young's Modulus
+210 GPa
+Poisson's Ratio
+0.30
+Shear Modulus
+80.7692 GPa
+Thermal Expansion Coefficient
+0.00000000012 1/°C
+Thermal Conductivity
+56 W/(m·K)
+Specific Heat
+460 J/(kg·K)
+
+3.3.2 Stainless Steel Stainless steel is an alloy of tron that ts resistant to rusting and corrosion, 3.3.3 Electric Motor
+Electric motors used in this work sre carefully selected so as to meet the torque, speed and
+requirements of the drainage cleaner. This motor must be able to deliver the required
+ve torque to move the chain conveyor.
+
+Printed page 19 — source photograph IMG-20261021-WA0072.jpg
+Unreadable source: no text, page number, calculation or figure could be verified from the supplied photograph. No reconstructed source content has been inserted on this page.
+Temporary reference images are stored outside the final document in output/page19_reference/. A clearer, evenly lit, focused photograph of the original printed page 19 is required.
+ar panel consists of 5 Rye A solar pans of an assembly of solar cells, Ideally, a solar cell can be modeled by a
+saprent souree in pa i iode : ‘ i current source 111 Pp rallel with a diode. However, since no solar cell can be practically ideal, a
+chunt resistance Ry and @ series resistance R,components are added to the model, The resulting
+wivalent circuit of a solar cell is shown in Figure 3.1
+Diode
+he equation which describes the current- voltage characteristics of the cell is given as
+lv +IR. epee a
+q: charge on an electron
+n: diode quality factor
+T: working temperature of cell Vi: load voltage
+Jo; saturation current of diode I: current through Rs
+I, load current.
+
+Figure 3.1: Schematic diagram of a solar cell (Adejuyigbe et al., 2013)
+
+4.3.5 Waste Collector/Trash Can
+2m ¢
+rmoplastic material is used in fabricating the an o
+jubility, light weight, easy of moulding and resistance to « 3.3.6 Power Supply and Battery
+power supply consists of 2 12V, 50Watts solar panel. 2 20A ct controller
+Ah, \ead acid battery. The power supply circuit is shown in fi
+vere TheEngineeringProjects.com
+ire 3.2; Power Supply Circuit 4 Fabrication Procedure
+achine frame is fabricated from 38.1mm mild steel pipe of 1.5mm. In the fabrication of the
+ine frame, several instruments were used such as an are welding machine, a hack saw, and
+grinder, a vice, square and measuring tape. The are welding machine was set at 145A. In , :
+cating the frame, two lengths of 1016mm are measured using a measuring tape and cut using
+
+Figure 3.2: Power Supply Circuit
+
+cksaw with one end of the pipes chamfered One length of 544.2mm measured and ot
+both ends chamfered. Following the same procedure, two lengths of SOdmm are cot with
+mfers on both ends to match that of the previously cut pieces
+se cut pieces are arranged and tack welded. A square tule and plum are used in order 0 ure straightness of the pipes. After checking and certifying their proper alignment. the tacked « is then welded using an are welding machine and filler rod. An
+ing of excess wields at the welded joints.
+ings are housed in pearing sittings which ere fabricated from %% inch square pipes. Four
+ing sittings are fabricated. The bearing sittings are then welded in place to the machine
+chafis are cut to 2 length of 609.6mm and fitted in place on the bearings. Sprockets are
+ided to the top shaft and the chain attached with the bottom shaft serving as an idler. The
+ins are linked with a wire mesh to from the conveyor.
+
+3.5 Design Calculation
+» y
+P = total electrical power (W); V = total supply voltage (V); I = total current from solar panels (A); P = V × I = 12 V × 5 A = 60 W
+«
+eh
+
+Design of Shaft
+σmax = (16T/πd³)[M + √(M² + T²)] (4.3)
+(4.4) σmax = 16T/(πd³)[M + √(M² + T²)]
+T = 60P/(2πN) = 60 × 120 / (2π × 1400) = 0.819 Nm (4.6)M = 245 N × 0.3048 / 2 = 37.34 Nm (4.7)σmax = 297/2 = 148.5 MPa (4.8)τmax = 148.5/2 = 74.25 MPa (4.9)T = twisting moment (torque) on the shaftsM = maximum bending moment in the shaftsσmax = maximum allowable bending stressτmax = maximum allowable shear stress
+P = power transmitted in the shaft [W]
+N = speed in revolutions per minute (rpm)
+24
+(4.7)
+(4.8)
+(4.9)
+
+Weight of the load
+= Yield point stress of shaft material
+= Factor of Safety
+35.3 Velocity of Chain Conveyor velocity of the chain conveyor is the speed at which the chain conveyor picks and delivers ty can be calculated by the expression in
+ting solid waste into the waste collector. This veloci
+(4.10)
+(4.1)
+S = Velocity of the Chain Conveyor [ms⁻¹].
+D= Diameter of the sprocket=76.2[mm] = 0.0762m
+N= speed of the prime mover=150rpm [rpm].
+n= Number of teeth on the sprocket = 24.
+π = 3.142
+V = πDN/12 = 3.142 × 0.0762 × 150 / 12 = 2.99 m/s
+(4.10)
+3.5.4 Load on the Chain
+
+sc maximum load that can be conveyed by the chain conveyor This can be determmed
+he expression in 4.12
+L = G × C × w (4.12)
+L = Maximum Load on the Chain [N].
+C= Centre Distance [m] = 0.5m
+G= Load per square meter = 5.88 m⁻²
+w = Weight of the conveyor = 1.45 kg × 9.8 = 14.21 N; L = 5.88 × 0.5 × 14.12 = 20.59 N (printed value; independent arithmetic gives 41.51 N, flagged as an original arithmetic error)
+3.5.5 Effective Tension is the force required to move the conveyor. It can be expressed mathematically as:
+Effective tension = F(L + w)
+F= Force generated by Electric Motor [N] = 58.8N; L = Maximum Load on the Chain [N] =20.59N
+F = 58.8 × (20.59 + 14.21) = 2046.24 N
+
+T= torque
+m= combined mass of chain and load=1.45kg
+a= acceleration.
+r=radius for coupler = 0.09
+T = 1.45 × 0.003 × 0.09 = 3.9 × 10⁻⁴ Nm
+
+suse ile io
+ey ober’ ytion Stages
+ous machine processes
+3.3(a): metal framework done with vari
+
+Figure 3.3: Metal Framework done with Various Machine Processes
+
+n S oS. bad y 45 °o so) o Ss e n a Ss bcd [S) vo 5 ie) > oO o o oe os a oO 3) oS! ee ° 5 i) B= a i 2 a ne o fog)
+
+Figure 3.3: Fabrication of the Chain conveyor mechanism and other parts
+
+ee
+epee?
+pak
+. eted ): Model Fabrication C complete
+ay Si ty
+g
+
+Figure 3.3: Model Fabrication Completed
+
+eptual design
+oftware
+solidworks s
+31
+
+Figure 3.4: 3D Modelling done in Solidworks software
+
+CHAPTER 4 | RES? ESULT AND DISCUSSIONS
+performance Evaluation and Discussi ton
+sbricated Was tested using su ir ch e . . te in an open di wihage chann ol of H09.omum X s:o 2mm to evahiate the charac Sh The eS 3192 ractenstice chine K machine pertormance. © following esults were
+spe 4.1: Experimental evaluation of machine
+Test Number
+Number of Floating Plastic Bottles
+Number of Plastic Bottles collected
+Number of Plastic Bottles not collected
+1
+20
+17
+3
+2
+30
+24
+6
+3
+35
+29
+6
+4
+40
+33
+7
+5
+45
+37
+8
+6
+50
+40
+10
+
+a : z calculated to be. Thus, the avera ge efficiency of the machine can be cale
+
+Efficiency = (4.925 / 6) × 100 = 82.08%
+the result obtained, the fabri ; fot the re abricated machine was found to have an overall efficiency of
+3 (S%-
+from the above evaluation we are made to see two things; the rate at which the machine performance will be and the level of effectiveness when operating at full capacity, although some waste material will not be collected along the line, the corresponding result shown from the
+evaluation a much acceptable outcome. 4,2 Bill of Materials
+Table 4.2: Bill of Materials
+Material
+Unit
+Unit Cost
+Multiplied Cost
+Solar Panel
+1
+12,000
+12,000
+Shaft
+1
+4,500
+4,500
+Bearing
+4
+1,200
+4,800
+Wire mesh
+1
+2000
+2000
+Sprocket
+2
+1500
+3,000
+Chain
+2
+3000
+3000
+Electric Motor
+1
+12000
+12,000
+¾ inch square pipe
+1
+1900
+1900
+1¼ Square pipe
+2
+4300
+8600
+Battery (7.5Ah)
+1
+7,000
+7,000
+¾ Flat Bar
+1
+1200
+1200
+
+
+Material
+Unit
+Unit Cost
+Multiplied Cost
+Switch
+2
+1000
+2000
+Wire
+10 m
+550
+5,500
+Jack
+1
+2400
+2400
+Total Material Cost
+
+
+80,700
+
+SS — ane
+indirect comparison to the marketing price, this project is very much at the lower cost because {the adaption of very simple mechanism and construction materials that are easily available.
+The total material cost is $80,700 while to obtain on any open market is an estimated cost of & 178,844 ( for a Vevor Drain Cleaning Machine).
+43 Maintenance of the Machine | The machine should not be over worked as to prevent early breakdown of parts.
+2, Grease or lubricant should be applied adequately between the chain and the sprocket to
+reduce any form of friction between the two parts.
+3. During routine maintenance all parts should be checked for fault, especially terminated
+cable line in order to prevent any form hazardous incidents.
+4 All maintenance procedure should be done when the machine is power off and removed
+from the drainage with the appropriate safety equipment.
+
+CHAPTER 5
+CONCLUSION
+al onclusion
+_ cork, a drainage cleaner machine was designed and fabricated for evacuation of floating
+wy open drainages such as gutters. This machine was fabricated using locally sourced
+ics
+‘ce such as mild steel, electric motor, 4 12V battery, two chains used in forming 4
+‘ie eral
+vor, stainless steel shafts and four bearings.
+wonve
+he fabricated machine when tested was found to have an overall efficiency of 82% thus. plastic bottles, polyethene and other
+gaking it ideal for collection of floating solid wastes such as
+forms of floating solid wastes which are commonly found in open drainages.
+The machine was also found to be cost effective and affordable to fabricate as the overall cost of materials used for the fabrication of the machine was calculated to be NGN80700. Also, through
+s found to be self-sustaining.
+the use of solar power, machine wa
+§.2 Recommendation
+The machine developed in this study was able to satisfy the aim and objectives for which it was designed. However, there are some improvements that could be made. These include:
+i ‘The control of run time of the machine should be automated using remote control. | Variable speed control should be incorporated together with sensors so as to increase the speed of the conveyor depending of the amount of floating waste detected.
+
+ii. Due to the nature of the machine work, being subme
+of high corrosion resistance material such 2s stainless s
+the framework should be employed for longer life span of tae
+5,3 Contribution to knowledge
+This study has been able to contribute to knowledge by effectively desig:
+machine capable of collecting floating waste from open drainage channels.
+
+REFERENCES
+4.6 ea Man & Nogland, W. (2013), Solid Sas ‘ "ye cloping countries . Waste youl 33 (1); 220-232, CG
+», M, S., Febin, J., Jeeson, C., & Ree . Missy y Coy eenu, M, G. (2016). An Advanced Mobile y» Floor Cleaning IJAREEIE Vol. 5, 20/6. Nellimattom, Kerala, india. Mar
+Institute of Technology and Science .
+"i T. Rohit Robot fo Rasclios it p, & Ahmade, K. (2013), Impact of Sol international Journal of Sustainable Develop
+lid Waste on Health and the Environment. ment and Green Economics , 02 (01): 2315-
+4721. (2011). The Proper Care and Use of a Garbage Disposal . Disposal Mag. - G., & Magesh, A.
+Albert, R. Power. -
+P., Amirthalingam, P., Barath, k. E., Janarthanan, d Fabrication of Garbage Collector on the Beach Using Solar | of Engineering & Technology, 7 (3) 394-396.
+s and Waste Conversion
+gnin, As Nagasankar, (2018). Design an International Journa:
+D. (2011). Waste Management, Waste Resource Facilitie Management, 52: 1280-1287.
+Ayhan, Processes. Energy Conversion and K. T. (2009). Evaluation of Solid Waste Generation, Developing Countries: ‘A Case Study of Nigeria. Journa Sciences and Environmental Management, 13 (03): 83-88. H,, & He, P. (20 14). Pyrolysis technologies for municii 1,34 (12): 2466-2486.
+Babayemi, J., & Dauda, Categories and 1 of Applied
+Disposal Options in pal solid waste:
+Chen, D., Yin, L, Wang, A review . Waste Managemen
+Fadem, P. (2008). A Community Guide to Environm: jan Foundation Berkeley. ste Management Practic
+), Wa. ce of Sustainability.
+ental Health. California, USA:
+es; Literature Review (PDF). Dalhousie
+nformal Sector in Nigeria: Towards Economic Development, obal Urban Development Magazine,
+Uurban | alth, and Social Harmony. Gl
+nagement terms - (2003). In Handbook of Solid Waste ion Technologies (pp: 337-465. doi:10.1016/B978- (0675079). Buttenvorth-Heinemann, -
+S. ( 2016 ), Autonomous Cleaning Robot for Trends in
+ni | Journal of Advanced Research 3(4), 1-5.
+
+2092). eg of the special Attributes and chemical methods of solid waste ent in Nigeria. Environment Review 4 , (81): 1123-1346.
+a K Weses Y., & Sreenivasa, R. A. (2003). Physical properties and elemental s 0 n solid wastes of Hyderabad, . Indian Jornal of Environment & Janing, 7 (3), 543-548.
+v A., & Jeroen, B. (2011). Municipal Solid Waste Gollection Problems. Research Center
+for Informatics, Modelling and Simulation. 34, 1-34.
+gi Ry Mech V., Rigal, P., Darshita, S., & Dhaval, S. (2016). Design and Development of House Cleaning Robot. 3rd International Conference on Multidisciplinary Research & Practicex (pp- 27-30). India: RSI.
+onan, K. V, Vigneshwar, K., Sasikumar, M., Regin, R. C.. & Vishnuvineeth. K. ( 2019). Design and Fabrication of Smart Bin. International Journal of Engineering Science and
+Computing, 20921- 20924.
+anda, $., Mishra, B., & Tiwari, T. (2003). Municipal solid wastes in Hirakud Town (Orissa): (1) Preliminary survey. J, Enviromedia. Poll Res., 22(2), 289-292.
+Retricved from Britannica.com:
+anagement
+Nathanson, J. A: (2020). Solid Waste Management. nutps://wwrwbritannica.com/technology/solid-waste-M
+Ozoemene, M., Obienusi, E. A. & Ezenwaii, E. E. (2014). Evaluation of Domestic Solid Waste Disposal in Two Selected Housing Estates in Awka, Anambra State (Case Study of Udoka and Real Estates) . Journal of Environment and Earth Science, 4(16): 102-108.
+Raj, V. T., Aditya, M., Srivastava, M., & Ashwini, S. (2018). Design and Fabrication of Project on Water Bodies Cleaning Robot . International Journal of Engineering and
+Management Research, 15-17.
+ment. Educating Women for Sustainable geria; LHHP and the British Council.
+Sridhar, M. 1. (1996). Women in Waste Manage Environmental Management (p. 57). Owerni, Ni
+Tchobanoglous, G., & Kreith, F. (2002). Handbook of Solid Waste Management, 2nd Ed. Singapore: McGraw - Hill Book Company.
+United Nations Environment Programme (UNEP), ( 2015, May 22). Global Waste Management
+Outlook. Retrieved from web.unep.org: http://web.unep.org/ourplanet/september- 201 = junep-publications/global-waste-management-outlook-pat
+Environment Statistics. ( 2017, March 3), Retrieved from
+United Nations Statistics Division - unstats.un.org; unstats.wn,org
+United Nations Environment Programme (UNEP). (2017, September 3). Integrated Solid Waste Management. . Retrieved from web.unep.org: http;//web.unep.org/gpwnvwhat-we- do/integrated-solid-waste-management,
+38
+
+& Wilhelm, E. (2004). Municipal Solid Waste Nigeria, a case Study. Retrieved from
+aw44/NTRES331%2004
+__g,, Walston, A., Warren, E., Warsley, B., i fanagement in Developing Countries: jor.comell edt: http://www.dnr.comell.edw/s edia.com- (2014), Editorial Board/Aims & Scope. Waste Management, 34 (3): spr in 0,1016/S0956-053X(14)00026-9.
+(1984). Solid Waste Management in South-East Asia. New Delhi,
+Goel
+4 Health Organization. India:
+
+APPENDICES
+\; 3D Draw ing of Solid Waste Collector
+dis
+wy 000} B frame
+
+Appendix: 3D Drawing of Solid Waste Collector
+
+[OCR produced no text on this scanned page; diagram image retained below.]
+
+Appendix: Frame drawing
+
+B collector
+42
+
+Appendix: Collector drawing
+
+charge contreller
+
+Appendix: Charge controller circuit
+
+[OCR produced no text on this scanned page; diagram image retained below.]
+
+Appendix: Engineering drawing
+
+ee 22 a co yo oz
+SS Se
+| 7 Krape com
+
+Appendix: Engineering drawing
